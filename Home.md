@@ -7,6 +7,21 @@
 | accessToolUsage | [Access tool usage](#access-tool-usage) |
 | boundDeviceIndexNumber | Bound device index number (only present on `BOUNDDEVICE_*`) |
 
+Response on success:
+
+| Field | Description |
+| --- | --- |
+| loginChallenge | [Login challenge](#login-challenge) |
+
+### Login Challenge
+| Field | Description |
+| --- | --- |
+| attemptsLeft | Number of attempts left |
+| challenge | Challenge (hex) |
+| challengeDeviceDetails | Details (e.g. `/schemes/ATT_5_55/CH_1`) |
+| challengeHandle | Challenge handle |
+| userId | User id |
+
 ## `PUT /session/respondchallenge`
 | Field | Description |
 | --- | --- |
@@ -22,6 +37,28 @@
 | isBound | Boolean whether the device is bound |
 | imei | IMEI |
 | telephoneNo | Phone number |
+
+Response on success:
+
+| Field | Description |
+| --- | --- |
+| session | [Session](#session) |
+
+### Session
+| Field | Description |
+| --- | --- |
+| connectionType | Connection type |
+| deviceType | Device type |
+| lastLogonDate | Last logon date (long) |
+| representative | [Representative](#representative) |
+| representedCustomer | Represented customer |
+| selectedCustomer | Selected customer |
+
+### Representative
+| Field | Description |
+| --- | --- |
+| reference | Reference |
+| representativeClass | Representative class |
 
 ## Access Tool Usage
 | Type | Description |
