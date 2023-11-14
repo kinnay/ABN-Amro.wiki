@@ -6,3 +6,4 @@
 * Device binding
 * Logo metadata
 * Profile server settings
+* User preferences
