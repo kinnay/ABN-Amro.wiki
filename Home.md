@@ -20,6 +20,8 @@
 | boundDeviceIndexNumber | 0 or bound device index number |
 | isJailbrokenRooted | Boolean whether the device is jailbroken or rooted |
 | isBound | Boolean whether the device is bound |
+| imei | IMEI |
+| telephoneNo | Phone number |
 
 ## Access Tool Usage
 | Type | Description |
