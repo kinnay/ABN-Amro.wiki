@@ -1,4 +1,22 @@
-## `GET /session/loginchallenge`
+Authorization Service
+---
+
+## Methods
+| Method | Path |
+| --- | --- |
+| DELETE | [`/session`](#delete-session) |
+| GET | [`/session/loginchallenge`](#get-sessionloginchallenge) |
+| PUT | [`/session/loginresponse`](#put-sessionloginresponse) |
+| GET | `/session/sessionhandoverchallenge` |
+| POST | `/usertokens/session/scenariochallenge` |
+| POST | `/usertokens/session/scenarioresponse` |
+| POST | `/usertokens/session/scenariosigningmethod` |
+
+## DELETE /session
+Deletes the currently active session.
+
+## GET /session/loginchallenge
+Requests a new login challenge.
 
 | Param | Description |
 | --- | --- |
@@ -22,7 +40,9 @@ Response on success:
 | challengeHandle | Challenge handle |
 | userId | User id |
 
-## `PUT /session/respondchallenge`
+## PUT /session/loginresponse
+Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sessionloginchallenge).
+
 | Field | Description |
 | --- | --- |
 | accountNumber | Part of IBAN after bank code |
