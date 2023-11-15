@@ -8,7 +8,7 @@ The methods that are provided by the API can be classified into the following se
 * [Authorization](Authorization-Service)
 * CMS text
 * Constellation enrollment
-* Device binding
+* [Device binding](Device-Binding-Service)
 * Google pay
 * Ideal
 * Idin
