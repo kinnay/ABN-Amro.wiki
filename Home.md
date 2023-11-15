@@ -9,10 +9,16 @@ This page explains general concepts about the API. For more specific information
 ### Mobile App User Agent
 The user agent of mobile applications is formatted as follows (including the brackets):
 
-`[App name]/[App version] [Brand name]/[Model name] [Platform name]/[Relese name] [Device id] [Account number] [Card number]`
+`[App name]/[App version] [Brand name]/[Model name] [Platform name]/[Release name] [Installation id] [Account number] [Card number]`
 
 | Field | Description |
 | --- | --- |
 | App name | `Bankieren` |
 | App version | App version (e.g. `12.44`) |
-...
+| Brand name | `Apple` / `Samsung` / etc. |
+| Model name | E.g. `iPhone14,6` |
+| Platform name | `iOS` / `Android` |
+| Release name | OS version (e.g. `16.0.1`) |
+| Installation id | UUID that is generated once per app installation |
+| Account number | Part of IBAN behind bank code (empty until the session is [authorized](Authorization-Service)) |
+| Card number | Bank card number (empty until the session is [authorized](Authorization-Service)) |
