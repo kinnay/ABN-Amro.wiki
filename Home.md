@@ -4,9 +4,12 @@ The API is provided at https://www.abnamro.nl, and is used by both the website a
 
 This page explains general concepts about the API. For more specific information, visit the page that contains the [list of services](Services).
 
-* [Mobile app user agent](#mobile-app-user-agent)
+Table of contents:
 
-### Mobile App User Agent
+* [Mobile app user agent](#mobile-app-user-agent)
+* [API errors](#api-errors)
+
+## Mobile App User Agent
 The user agent of mobile applications is formatted as follows (including the brackets):
 
 `[App name]/[App version] [Brand name]/[Model name] [Platform name]/[Release name] [Installation id] [Account number] [Card number]`
@@ -16,9 +19,33 @@ The user agent of mobile applications is formatted as follows (including the bra
 | App name | `Bankieren` |
 | App version | App version (e.g. `12.44`) |
 | Brand name | `Apple` / `Samsung` / etc. |
-| Model name | E.g. `iPhone14,6` |
+| Model name | E.g. `iPhone15,4` |
 | Platform name | `iOS` / `Android` |
-| Release name | OS version (e.g. `16.0.1`) |
+| Release name | OS version (e.g. `17.1.1`) |
 | Installation id | UUID that is generated once per app installation |
 | Account number | Part of IBAN behind bank code (empty until the session is [authorized](Authorization-Service)) |
 | Card number | Bank card number (empty until the session is [authorized](Authorization-Service)) |
+
+Example:
+`[Bankieren]/[12.44] [Apple]/[iPhone15,4] [iOS/17.1.1] [487128F4-ABDE-4667-8103-E4D2C8AF415E] [8731326943] [231]`
+
+## API Errors
+When an error occurs, the API returns the following payload:
+
+| Field | Description |
+| --- | --- |
+| messages | List of error messages |
+
+Each message has the following fields:
+
+| Field | Description |
+| --- | --- |
+| messageKey | Error code |
+| params | Unknown (null) |
+| messageType | Severity (`ERROR`) |
+| messageText | Error message |
+
+A list of message codes can be obtained here:
+
+* https://www.abnamro.nl/mobileremoteconfigurations/mobielbankieren/nl/remotemessages.json
+* https://www.abnamro.nl/mobileremoteconfigurations/mobielbankieren/en/remotemessages.json
