@@ -2,7 +2,7 @@
 
 * Address
 * App compatibility
-* Authorization
+* [Authorization](#authorization-service)
 * CMS text
 * Constellation enrollment
 * Device binding
