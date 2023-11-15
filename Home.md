@@ -1,27 +1,7 @@
-## Services
+Welcome! This wiki describes the API that is used by ABN AMRO applications.
 
-* Address
-* App compatibility
-* [Authorization](Authorization-Service)
-* CMS text
-* Constellation enrollment
-* Device binding
-* Google pay
-* Ideal
-* Idin
-* Interaction API
-* Investment
-* Logo metadata
-* Multi banking
-* Out of band
-* Payment
-* Payment alert settings
-* Products V2
-* Profile server settings
-* Push notification
-* Registration
-* Short disturbance message
-* Sign item document
-* Signing
-* Task list
-* User preferences
+The API is provided at https://www.abnamro.nl, and is used by both the website and mobile apps. The request and response body are JSON-encoded.
+
+This page explains general concepts about the API. For more specific information, visit the page that contains the [list of services](Services).
+
+### User Agent
