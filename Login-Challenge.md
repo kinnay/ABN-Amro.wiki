@@ -1,4 +1,4 @@
-[[Home]] > Login Challenge
+[[Services]] > [Authorization](Authorization-Service) > Login Challenge
 ---
 
 The login challenge and response, which are used by the [authorization service](Authorization-Service), contain a bunch of values. Every value is encoded as follows:
