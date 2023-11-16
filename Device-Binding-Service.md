@@ -1,4 +1,4 @@
-Device Binding Service
+[[Services]] > Device Binding
 ---
 
 ## Methods
