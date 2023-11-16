@@ -1,4 +1,4 @@
-Authorization Service
+[[Services]] > Authorization
 ---
 
 Most services require the user to be authorized. This can be done with the authorization service. The [`/session/loginchallenge`](#get-sessionloginchallenge) method provides a challenge and a session cookie. If the client solves the challenge successfully, with [`/session/loginresponse`](#put-sessionloginresponse), the session becomes authorized and the user can call other services.
