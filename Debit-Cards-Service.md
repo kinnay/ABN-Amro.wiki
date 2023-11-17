@@ -18,3 +18,9 @@
 
 ## GET /debitcards
 This method lists the debit cards that are associated to the active account.
+
+Response on success:
+
+| Field | Description |
+| --- | --- |
+| debitcardList | Debit card list |
