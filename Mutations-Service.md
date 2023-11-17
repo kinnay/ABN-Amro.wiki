@@ -57,7 +57,7 @@ On success, this method returns the following response:
 | counterAccountNumber | Counter account number |
 | counterAccountType | Counter account type |
 | currencyIsoCode | Currency iso code |
-| debitCredit | Debit or credit |
+| debitCredit | `DEBIT` / `CREDIT` |
 | descriptionLines | List of strings |
 | indicatorDigitalInvoice | Boolean |
 | mutationCode | Mutation code |
