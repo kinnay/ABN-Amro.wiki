@@ -7,6 +7,7 @@ This page explains general concepts about the API. For more specific information
 Table of contents:
 
 * [Mobile app user agent](#mobile-app-user-agent)
+* [Service versions](#service-version)
 * [API errors](#api-errors)
 
 ## Mobile App User Agent
@@ -28,6 +29,9 @@ The user agent of mobile applications is formatted as follows (including the bra
 
 Example:
 `[Bankieren]/[12.44] [Apple]/[iPhone15,4] [iOS/17.1.1] [487128F4-ABDE-4667-8103-E4D2C8AF415E] [8731326943] [231]`
+
+## Service Versions
+Some methods require an `x-aab-serviceversion` header that is set to the latest version of the method. This is indicated in this wiki where necessary.
 
 ## API Errors
 When an error occurs, the API returns the following payload:
