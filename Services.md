@@ -24,7 +24,7 @@ The methods that are provided by the API can be classified into the following se
 * Logo metadata
 * Mocca
 * Multi banking
-* Mutations
+* [Mutations](Mutations-Service)
 * Out of band
 * Payment
 * Payment alert settings
