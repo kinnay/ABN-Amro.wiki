@@ -103,3 +103,8 @@ Response on success:
 | startDate | Start date (only present if duration is temporary) |
 | endDate | End date (only present if duration is temporary) |
 | type | `PERMANENT` / `TEMPORARY` |
+
+## GET /debitcards/&lt;key&gt;
+This method returns information about a specific debit card. The key is formatted as follows: `<account number>;<card number>`.
+
+On success, this method returns a [debit card object](#debit-card-object).
