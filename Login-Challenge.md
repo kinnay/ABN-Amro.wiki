@@ -3,7 +3,7 @@
 
 The format of the login challenge depends on the type of 'access tool' that is used to authorize the session. Here is an overview:
 
-| Access mode | Challenge device details | Description |
+| Access tool usage | Challenge device details | Description |
 | --- | --- | --- |
 | `EDENTIFIER1` | `/schemes/ATT_1_12/CH_1` | Unknown |
 | `EDENTIFIER2_UNCONNECTED` | `/schemes/ATT_1_15/CH_1` | Unknown |
