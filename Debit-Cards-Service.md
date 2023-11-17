@@ -40,7 +40,7 @@ Response on success:
 | Field | Description |
 | --- | --- |
 | id | [Debit card id](#debit-card-id) |
-| cardStatus | `ACTIVE` / `INACTIVE` / `BLOCKED` |
+| cardStatus | `ACTIVE` / `INACTIVE` / `BLOCKED` / `EXPIRED` |
 | productCode | Product code |
 | cardOwnerName | Card owner name |
 | isATMLimitChangeAllowed | Is ATM limit change allowed |
