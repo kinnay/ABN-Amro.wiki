@@ -3,7 +3,7 @@
 
 The methods that are provided by the API can be classified into the following services:
 
-* Accounts
+* [Accounts](Accounts-Service)
 * [Address](Address-Service)
 * Address book
 * App compatibility
@@ -14,7 +14,7 @@ The methods that are provided by the API can be classified into the following se
 * Contact
 * Credit cards
 * Currence
-* Debit cards
+* [Debit cards](Debit-Cards-Service)
 * [Device binding](Device-Binding-Service)
 * Google pay
 * Ideal
