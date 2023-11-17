@@ -1,7 +1,21 @@
 [[Services]] > [Authorization](Authorization-Service) > Login Challenge
 ---
 
-The login challenge and response, which are used by the [authorization service](Authorization-Service), contain a bunch of values. Every value is encoded as follows:
+The format of the login challenge depends on the type of 'access tool' that is used to authorize the session. Here is an overview:
+
+| Access mode | Challenge device details | Description |
+| --- | --- | --- |
+| `EDENTIFIER1` | `/schemes/ATT_1_12/CH_1` | Unknown |
+| `EDENTIFIER2_UNCONNECTED` | `/schemes/ATT_1_15/CH_1` | Unknown |
+| `SOFTTOKEN` | `/schemes/ATT_5_55/CH_1` | [Soft token challenge](#soft-token-challenge) |
+| `BOUNDDEVICE_USERPIN` | `/schemes/ATT_9_62/CH_1` | Unknown |
+| `BOUNDDEVICE_TOUCHIDPIN` | `/schemes/ATT_9_66/CH_1` | Unknown |
+| `SESSION_HANDOVER` | Unknown | Unknown |
+
+## Soft Token Challenge
+In the soft token challenge, the server provides a public key. The client encrypts the user id and password with the public key and sends them back to the server.
+
+The challenge and response contain a bunch of values, each of which is encoded as follows:
 
 | Offset | Size | Description |
 | --- | --- | --- |
