@@ -26,7 +26,7 @@ Requests a new login challenge.
 | --- | --- |
 | accountNumber | Part of IBAN after bank code | 
 | cardNumber | Card number |
-| accessToolUsage | [Access tool usage](#access-tool-usage) |
+| accessToolUsage | [Access tool usage](Login-Challenge) |
 | boundDeviceIndexNumber | Bound device index number (only present on `BOUNDDEVICE_*`) |
 
 Response on success:
@@ -53,7 +53,7 @@ Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sess
 | cardNumber | Card number |
 | challengeHandle | Challenge handle |
 | response | Challenge response (hex) |
-| accessToolUsage | [Access tool usage](#access-tool-usage) |
+| accessToolUsage | [Access tool usage](Login-Challenge) |
 | challengeDeviceDetails | Challenge device details |
 | appId | `IPHONE_APP` / `ANDROID_APP` / `SIMPLE_BANKING` (web) |
 | boundDeviceIndexNumber | 0 or bound device index number |
@@ -83,13 +83,3 @@ Response on success:
 | --- | --- |
 | reference | Reference |
 | representativeClass | Representative class |
-
-## Access Tool Usage
-| Type |
-| --- |
-| `EDENTIFIER1` |
-| `EDENTIFIER2_UNCONNECTED` |
-| `SOFTTOKEN` |
-| `BOUNDDEVICE_USERPIN` |
-| `BOUNDDEVICE_TOUCHIDPIN` |
-| `SESSION_HANDOVER` |
