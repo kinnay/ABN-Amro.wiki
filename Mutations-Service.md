@@ -90,7 +90,15 @@ Response on success:
 | --- | --- |
 | mutations | List of [mutation objects](#mutation-object-1) |
 
+### Mutation Object
+| Field | Description |
+| --- | --- |
+| mutation | [Mutation](#mutation-1) |
+
 ### Mutation
 | Field | Description |
 | --- | --- |
-| mutation | [Mutation](#mutation) |
+| accountNumber | Account number |
+| paymentStatus | `DEFAULT` / `INITIAL` / `APPROVED` / `PENDING` / `REJECTED` |
+| sourceInquiryNumber | Source inquiry number |
+| statusTimestamp | Status timestamp |
