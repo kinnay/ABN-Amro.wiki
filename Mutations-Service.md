@@ -53,6 +53,8 @@ On success, this method returns the following response:
 | --- | --- |
 | amount | Amount |
 | balanceAfterMutation | Balance after mutation |
+| accountNumber | Account number |
+| accountType | Account type |
 | counterAccountName | Counter account name |
 | counterAccountNumber | Counter account number |
 | counterAccountType | Counter account type |
