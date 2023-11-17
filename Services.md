@@ -6,7 +6,7 @@ The methods that are provided by the API can be classified into the following se
 * [Address](Address-Service)
 * App compatibility
 * [Authorization](Authorization-Service)
-* Bank mail
+* [Bank mail](Bank-Mail-Service)
 * CMS text
 * Constellation enrollment
 * [Device binding](Device-Binding-Service)
