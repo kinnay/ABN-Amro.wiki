@@ -5,7 +5,7 @@
 | Method | Path |
 | --- | --- |
 | GET | [`/debitcards`](#get-debitcards) |
-| GET | `/debitcards/<key>` |
+| GET | [`/debitcards/<key>`](#get-debitcardskey) |
 | POST | `/debitcards/<key>/geoprofilesettingsupdaterequest` |
 | POST | `/debitcards/<key>/limitsettingscancellationrequest` |
 | POST | `/debitcards/<key>/limitsettingsupdaterequest` |
