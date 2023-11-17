@@ -85,11 +85,11 @@ Response on success:
 | representativeClass | Representative class |
 
 ## Access Tool Usage
-| Type | Description |
-| --- | --- |
-| `EDENTIFIER1` | |
-| `EDENTIFIER2_UNCONNECTED` | |
-| `SOFTTOKEN` | |
-| `BOUNDDEVICE_USERPIN` | |
-| `BOUNDDEVICE_TOUCHIDPIN` | |
-| `SESSION_HANDOVER` | |
+| Type |
+| --- |
+| `EDENTIFIER1` |
+| `EDENTIFIER2_UNCONNECTED` |
+| `SOFTTOKEN` |
+| `BOUNDDEVICE_USERPIN` |
+| `BOUNDDEVICE_TOUCHIDPIN` |
+| `SESSION_HANDOVER` |
