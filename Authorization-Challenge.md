@@ -6,13 +6,13 @@ The format of the login challenge depends on the type of 'access tool' that is u
 | Access tool usage | Challenge device details | Description |
 | --- | --- | --- |
 | `EDENTIFIER1` | `/schemes/ATT_1_12/CH_1` | Unknown |
+| `SESSION_HANDOVER` | `/schemes/ATT_1_12/CH_1` | Unknown |
 | `EDENTIFIER2_UNCONNECTED` | `/schemes/ATT_1_15/CH_1` | Unknown |
 | `EDENTIFIER2_CONNECTED` | `/schemes/ATT_1_16/CH_1` | Unknown |
 | `SOFTTOKEN` | `/schemes/ATT_5_55/CH_1` | [Soft token challenge](#soft-token-challenge) |
 | `BOUNDDEVICE_USERPIN` | `/schemes/ATT_9_62/CH_1` | Unknown |
 | `BOUNDDEVICE_TOUCHIDPIN` | `/schemes/ATT_9_66/CH_1` | Unknown |
 | `OOBGENERIC` | `/schemes/ATT_9_69/CH_1` | Out-of-band |
-| `SESSION_HANDOVER` | Unknown | Unknown |
 
 ## Soft Token Challenge
 In the soft token challenge, the server provides a public key. The client encrypts the user id and password with the public key and sends them back to the server.
