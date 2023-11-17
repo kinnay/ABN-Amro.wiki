@@ -55,7 +55,7 @@ Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sess
 | response | Challenge response (hex) |
 | accessToolUsage | [Access tool usage](#access-tool-usage) |
 | challengeDeviceDetails | Challenge device details |
-| appId | `IPHONE_APP` or `ANDROID_APP` |
+| appId | `IPHONE_APP` / `ANDROID_APP` / `SIMPLE_BANKING` (web) |
 | boundDeviceIndexNumber | 0 or bound device index number |
 | isJailbrokenRooted | Boolean whether the device is jailbroken or rooted |
 | isBound | Boolean whether the device is bound |
