@@ -1,4 +1,4 @@
-[[Services]] > [Authorization](Authorization-Service) > Login Challenge
+[[Services]] > [Authorization](Authorization-Service) > Authorization Challenge
 ---
 
 The format of the login challenge depends on the type of 'access tool' that is used to authorize the session. Here is an overview:
