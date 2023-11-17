@@ -61,7 +61,8 @@ On success, this method returns the following response:
 | descriptionLines | List of strings |
 | indicatorDigitalInvoice | Boolean |
 | mutationCode | Mutation code |
-| transactionTimestamp | Transaction timestamp |
+| transactionTimestamp | Transaction timestamp (string) |
+| transactionDate | Transaction date (timestamp in milliseconds) |
 | valueDate | Value date (timestamp in milliseconds) |
 | bookDate | Book date (timestamp in milliseconds) |
 
