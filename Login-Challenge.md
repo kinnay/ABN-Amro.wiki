@@ -10,6 +10,7 @@ The format of the login challenge depends on the type of 'access tool' that is u
 | `SOFTTOKEN` | `/schemes/ATT_5_55/CH_1` | [Soft token challenge](#soft-token-challenge) |
 | `BOUNDDEVICE_USERPIN` | `/schemes/ATT_9_62/CH_1` | Unknown |
 | `BOUNDDEVICE_TOUCHIDPIN` | `/schemes/ATT_9_66/CH_1` | Unknown |
+| `OOBGENERIC` | `/schemes/ATT_9_69/CH_1` | Out-of-band |
 | `SESSION_HANDOVER` | Unknown | Unknown |
 
 ## Soft Token Challenge
