@@ -87,5 +87,5 @@ Response on success:
 ### Representative
 | Field | Description |
 | --- | --- |
+| class | Representative class |
 | reference | Reference |
-| representativeClass | Representative class |
