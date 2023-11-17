@@ -63,10 +63,12 @@ On success, this method returns the following response:
 | descriptionLines | List of strings |
 | indicatorDigitalInvoice | Boolean |
 | mutationCode | Mutation code |
-| transactionTimestamp | Transaction timestamp (string) |
+| paymentStatus | `DEFAULT` / `INITIAL` / `APPROVED` / `PENDING` / `REJECTED` |
+| statusTimestamp | Status timestamp (in milliseconds) |
 | transactionDate | Transaction date (timestamp in milliseconds) |
 | valueDate | Value date (timestamp in milliseconds) |
 | bookDate | Book date (timestamp in milliseconds) |
+| transactionTimestamp | Transaction timestamp (string) |
 
 ### Action
 | Field | Description |
@@ -87,22 +89,4 @@ Response on success:
 
 | Field | Description |
 | --- | --- |
-| mutationsList | [Mutations list](#mutations-list-1) |
-
-### Mutations List
-| Field | Description |
-| --- | --- |
-| mutations | List of [mutation objects](#mutation-object-1) |
-
-### Mutation Object
-| Field | Description |
-| --- | --- |
-| mutation | [Mutation](#mutation-1) |
-
-### Mutation
-| Field | Description |
-| --- | --- |
-| accountNumber | Account number |
-| paymentStatus | `DEFAULT` / `INITIAL` / `APPROVED` / `PENDING` / `REJECTED` |
-| sourceInquiryNumber | Source inquiry number |
-| statusTimestamp | Status timestamp |
+| mutationsList | [Mutations list](#mutations-list) |
