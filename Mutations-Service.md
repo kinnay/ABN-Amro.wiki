@@ -1,0 +1,96 @@
+[[Services]] > Mutations
+---
+
+## Methods
+| Method | Path |
+| --- | --- |
+| GET | [`/mutations/<iban>`](#get-mutationsiban-search) (search) |
+| GET | [`/mutations/<iban>`](#get-mutationsiban-refresh) (refresh) |
+
+## GET /mutations/&lt;iban&gt; (search)
+| :information_source: Service version: v3 |
+| --- |
+
+This method returns mutations of the given bank account.
+
+There are two ways to call this method. This is the standard way.
+
+| Param | Description |
+| --- | --- |
+| pageSize | Page size (up to 20) |
+| includeActions | `BASIC` |
+| lastMutationKey | Last mutation key (optional) |
+| mostRecentMutationKey | Most recent mutation key (optional) |
+| searchText | Search text (optional) |
+| amountFrom | Minimum amount (optional) |
+| amountTo | Maximum amount (optional) |
+| cdIndicatorAmountFrom | `CREDIT` / `DEBIT` (optional) |
+| cdIndicatorAmountTo | `CREDIT` / `DEBIT` (optional) |
+| bookDateFrom | Book date from (optional) |
+| bookDateTo | Book date to (optional) |
+
+On success, this method returns the following response:
+
+| Field | Description |
+| --- | --- |
+| mutationsList | [Mutations list](#mutations-list) |
+
+### Mutations List
+| Field | Description |
+| --- | --- |
+| clearCacheIndicator | Clear cache indicator (bool) |
+| lastMutationKey | Last mutation key |
+| mutations | List of [mutation objects](#mutation-object) |
+
+### Mutation Object
+| Field | Description |
+| --- | --- |
+| actions | List of [actions](#action) |
+| mutation | [Mutation](#mutation) |
+
+### Mutation
+| Field | Description |
+| --- | --- |
+| amount | Amount |
+| balanceAfterMutation | Balance after mutation |
+| counterAccountName | Counter account name |
+| counterAccountNumber | Counter account number |
+| counterAccountType | Counter account type |
+| currencyIsoCode | Currency iso code |
+| debitCredit | Debit or credit |
+| descriptionLines | List of strings |
+| indicatorDigitalInvoice | Boolean |
+| mutationCode | Mutation code |
+| transactionTimestamp | Transaction timestamp |
+| valueDate | Value date |
+
+### Action
+| Field | Description |
+| --- | --- |
+| name | Name |
+| userActionIndicator | User action indicator |
+
+## GET /mutations/&lt;iban&gt; (refresh)
+| :information_source: Service version: v3 |
+| --- |
+
+| Param | Description |
+| --- | --- |
+| view | `REFRESH` |
+| sourceInquiryNumbers | Source inquiry numbers |
+
+Response on success:
+
+| Field | Description |
+| --- | --- |
+| mutationsList | [Mutations list](#mutations-list-1) |
+
+### Mutations List
+| Field | Description |
+| --- | --- |
+| mutations | List of [mutation objects](#mutation-object-1) |
+
+### Mutation
+| Field | Description |
+| --- | --- |
+| mutation | [Mutation](#mutation) |
