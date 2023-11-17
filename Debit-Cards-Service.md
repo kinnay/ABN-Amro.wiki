@@ -46,6 +46,9 @@ Response on success:
 | isATMLimitChangeAllowed | Is ATM limit change allowed |
 | isPOSLimitChangeAllowed | Is POS limit change allowed |
 | isGeoProfileChangeAllowed | Is geo profile change allowed |
+| isATMLimitUpdateInProgress | Is ATM limit update in progress |
+| isPOSLimitUpdateInProgress | Is POS limit update in progress |
+| isGeoProfileUpdateInProgress | Is geo profile update in progress |
 | isManageLimitAuthorised | Is manage limit authorised |
 | isManageGeoProfileAuthorised | Is manage geo profile authorised |
 | atmLimit | ATM [limit](#limit) | ATM limit |
