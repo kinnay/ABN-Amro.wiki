@@ -20,6 +20,9 @@ The login challenge calculation is explained [here](Login-Challenge).
 Deletes the currently active session.
 
 ## GET /session/loginchallenge
+| :information_source: Service version: v2 |
+| --- |
+
 Requests a new login challenge.
 
 | Param | Description |
@@ -45,6 +48,9 @@ Response on success:
 | userId | User id |
 
 ## PUT /session/loginresponse
+| :information_source: Service version: v4 |
+| --- |
+
 Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sessionloginchallenge).
 
 | Field | Description |
