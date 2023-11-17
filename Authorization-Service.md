@@ -3,7 +3,7 @@
 
 Most services require the user to be authorized. This can be done with the authorization service. The [`/session/loginchallenge`](#get-sessionloginchallenge) method provides a challenge and a session cookie. If the client solves the challenge successfully, with [`/session/loginresponse`](#put-sessionloginresponse), the session becomes authorized and the user can call other services.
 
-The login challenge calculation is explained [here](Login-Challenge).
+The challenge calculation is explained [here](Authorization-Challenge).
 
 ## Methods
 | Method | Path |
@@ -11,7 +11,7 @@ The login challenge calculation is explained [here](Login-Challenge).
 | DELETE | [`/session`](#delete-session) |
 | GET | [`/session/loginchallenge`](#get-sessionloginchallenge) |
 | PUT | [`/session/loginresponse`](#put-sessionloginresponse) |
-| GET | `/session/sessionhandoverchallenge` |
+| GET | [`/session/sessionhandoverchallenge`](#get-sessionsessionhandoverchallenge) |
 | POST | `/usertokens/session/scenariochallenge` |
 | POST | `/usertokens/session/scenarioresponse` |
 | POST | `/usertokens/session/scenariosigningmethod` |
@@ -29,7 +29,7 @@ Requests a new login challenge.
 | --- | --- |
 | accountNumber | Part of IBAN after bank code | 
 | cardNumber | Card number |
-| accessToolUsage | [Access tool usage](Login-Challenge) |
+| accessToolUsage | [Access tool usage](Authorization-Challenge) |
 | boundDeviceIndexNumber | Bound device index number (only present on `BOUNDDEVICE_*`) |
 
 Response on success:
@@ -59,7 +59,7 @@ Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sess
 | cardNumber | Card number |
 | challengeHandle | Challenge handle |
 | response | Challenge response (hex) |
-| accessToolUsage | [Access tool usage](Login-Challenge) |
+| accessToolUsage | [Access tool usage](Authorization-Challenge) |
 | challengeDeviceDetails | Challenge device details |
 | appId | `IPHONE_APP` / `ANDROID_APP` / `SIMPLE_BANKING` (web) |
 | boundDeviceIndexNumber | 0 or bound device index number |
@@ -89,3 +89,10 @@ Response on success:
 | --- | --- |
 | class | Representative class |
 | reference | Reference |
+
+## GET /session/sessionhandoverchallenge
+| Param | Description |
+| --- | --- |
+| accessToolUsage | [Access tool usage](Authorization-Challenge) |
+
+On success, this method returns the same response as [`/session/loginchallenge`](#get-sessionloginchallenge).
