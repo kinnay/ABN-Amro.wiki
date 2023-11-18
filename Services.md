@@ -5,20 +5,20 @@ The methods that are provided by the API can be classified into the following se
 
 * [Accounts](Accounts-Service)
 * [Address](Address-Service)
-* Address book
-* App compatibility
+* [Address book](Address-Book-Service)
+* [App compatibility](App-Compatibility-Service)
 * [Authorization](Authorization-Service)
 * [Bank mail](Bank-Mail-Service)
-* CMS text
+* [CMS text](CMS-Text-Service)
 * Constellation enrollment
 * Contact
-* Credit cards
+* [Credit cards](Credit-Cards-Service)
 * Currence
 * [Debit cards](Debit-Cards-Service)
 * [Device binding](Device-Binding-Service)
 * Google pay
-* Ideal
-* Idin
+* [iDEAL](iDEAL-Service)
+* iDIN
 * Interaction API
 * Investment
 * Logo metadata
@@ -38,4 +38,4 @@ The methods that are provided by the API can be classified into the following se
 * Sign item document
 * Signing
 * Task list
-* User preferences
+* User preference
