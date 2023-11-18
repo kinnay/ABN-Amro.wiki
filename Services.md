@@ -10,18 +10,18 @@ The methods that are provided by the API can be classified into the following se
 * [Authorization](Authorization-Service)
 * [Bank mail](Bank-Mail-Service)
 * [CMS text](CMS-Text-Service)
-* Constellation enrollment
-* Contact
+* [Constellation enrollment](Constellation-Enrollment-Service)
+* [Contact](Contact-Service)
 * [Credit cards](Credit-Cards-Service)
-* Currence
+* [Currence](Currence-Service)
 * [Debit cards](Debit-Cards-Service)
 * [Device binding](Device-Binding-Service)
-* Google pay
+* [Google pay](Google-Pay-Service)
 * [iDEAL](iDEAL-Service)
 * iDIN
 * Interaction API
-* Investment
-* Logo metadata
+* [Investment](Investment-Service)
+* [Logo metadata](Logo-Metadata-Service)
 * Mocca
 * Multi banking
 * [Mutations](Mutations-Service)
@@ -33,7 +33,7 @@ The methods that are provided by the API can be classified into the following se
 * Push notification
 * QR Tikkie
 * Registration
-* Saving targets
+* [Saving targets](Saving-Targets-Service)
 * Short disturbance message
 * Sign item document
 * Signing
