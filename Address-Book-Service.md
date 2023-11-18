@@ -1,4 +1,4 @@
-[[Home]] > [[Services]] > Address Book
+[[Services]] > Address Book
 ---
 
 | Method | Path |
