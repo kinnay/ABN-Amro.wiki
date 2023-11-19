@@ -15,13 +15,13 @@ This service provides information about your bank accounts, including payment ac
 
 | Param | Description |
 | --- | --- |
-| productGroups | [Product groups](#product-groups) (comma separated) |
 | includeActionNames | Include [action names](#action-names) (comma separated) |
-| productBuildingBlocks | Product building blocks |
-| includeActions | `BASIC` |
+| productGroups | [Product groups](#product-groups) (comma separated, optional) |
+| productBuildingBlocks | Product building blocks (optional) |
+| includeActions | `BASIC` (optional) |
 | excludeBlocked | `true` or `false` (optional) |
-| excludeStatus | Exclude statuses |
-| bcNumber | BC number |
+| excludeStatus | Exclude statuses (optional) |
+| bcNumber | BC number (optional) |
 | contractIds | Contract ids (optional) |
 
 Response on success:
