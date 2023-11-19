@@ -15,7 +15,7 @@ This service provides information about your bank accounts, including payment ac
 
 | Param | Description |
 | --- | --- |
-| productGroups | Product groups |
+| productGroups | [Product groups](#product-groups) |
 | includeActionNames | Include action names |
 | productBuildingBlocks | Product building blocks |
 | includeActions | `BASIC` |
@@ -71,6 +71,23 @@ Response on success:
 | buildingBlockId | Building block id |
 | id | Id |
 | name | Name |
-| productGroup | Product group |
+| productGroup | [Product group](#product-group) |
 | resourceType | Resource type |
 | transferOptions | List of strings |
+
+## Product Groups
+| Product group |
+| --- |
+| PAYMENT_ACCOUNTS |
+| SAVINGS_ACCOUNTS |
+| GARNISHMENT_ACCOUNTS |
+| VARIABLE_SAVINGS_TOR_FLAT |
+| VARIABLE_SAVINGS_TOR_BONUS |
+| INVESTMENTS |
+| PROFILE_FUND_SETTINGS |
+| CREDITS_MAHUKO_REVOLVING |
+| CREDITS_ACBS |
+| CREDITS_MAHUKO_NON_REVOLVING_AAB |
+| CREDIT_CARDS_PRIVATE_AND_RETAIL |
+| PAYMENT_SERVICES |
+| MORTGAGE |
