@@ -71,7 +71,7 @@ Response on success:
 | buildingBlockId | Building block id |
 | id | Id |
 | name | Name |
-| productGroup | [Product group](#product-group) |
+| productGroup | [Product group](#product-groups) |
 | resourceType | Resource type |
 | transferOptions | List of strings |
 
