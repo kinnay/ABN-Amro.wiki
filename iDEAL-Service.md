@@ -3,7 +3,6 @@
 
 | Method | Path |
 | --- | --- |
-| GET | `/contracts` |
 | GET | `/idealtransactions/<key>` |
 | DELETE | `/idealtransactions/<key>` |
 | GET | `/idealtransactions/<key>/signingchallenge` |
