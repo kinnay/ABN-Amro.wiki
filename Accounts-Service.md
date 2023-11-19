@@ -16,7 +16,7 @@ This service provides information about your bank accounts, including payment ac
 | Param | Description |
 | --- | --- |
 | productGroups | [Product groups](#product-groups) (comma separated) |
-| includeActionNames | Include action names |
+| includeActionNames | Include [action names](#action-names) (comma separated) |
 | productBuildingBlocks | Product building blocks |
 | includeActions | `BASIC` |
 | excludeBlocked | `true` or `false` (optional) |
@@ -51,7 +51,7 @@ Response on success:
 ### Action
 | Field | Description |
 | --- | --- |
-| name | Name |
+| name | [Name](#action-names) |
 
 ### Balance
 | Field | Description |
@@ -91,3 +91,16 @@ Response on success:
 | CREDIT_CARDS_PRIVATE_AND_RETAIL |
 | PAYMENT_SERVICES |
 | MORTGAGE |
+
+## Action Names
+| Action name |
+| --- |
+| VIEW_PAYMENTS |
+| MANAGE_DOMESTIC_PAYMENTS |
+| SIGN_DOMESTIC_PAYMENTS |
+| VIEW_WEALTH_OVERVIEW |
+| VIEW_PORTFOLIO_OVERVIEW |
+| MANAGE_INVESTMENT_ORDERS |
+| MANAGE_OPTION_ORDERS |
+| VIEW_ORDER_STATUS |
+| VIEW_PROFILE_FUND_SETTINGS |
