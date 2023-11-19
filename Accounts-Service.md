@@ -15,7 +15,6 @@ This service provides information about your bank accounts, including payment ac
 
 | Param | Description |
 | --- | --- |
-| contractIds | Contract ids (optional) |
 | productGroups | Product groups |
 | includeActionNames | Include action names |
 | productBuildingBlocks | Product building blocks |
@@ -23,6 +22,7 @@ This service provides information about your bank accounts, including payment ac
 | excludeBlocked | `true` or `false` (optional) |
 | excludeStatus | Exclude statuses |
 | bcNumber | BC number |
+| contractIds | Contract ids (optional) |
 
 Response on success:
 
