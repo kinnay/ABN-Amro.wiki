@@ -1,8 +1,74 @@
 [[Services]] > Accounts
 ---
 
+This service provides information about your bank accounts, including current accounts, saving accounts and investments.
+
 ## Methods
 | Method | Path |
 | --- | --- |
-| GET | `/contracts` |
+| GET | [`/contracts`](#get-contracts) |
 | GET | `/accruedinterests/<account key>` |
+
+## GET /contracts
+| :information_source: Service version: v2 |
+| --- |
+
+| Param | Description |
+| --- | --- |
+| contractIds | Contract ids (optional) |
+| productGroups | Product groups |
+| includeActionNames | Include action names |
+| productBuildingBlocks | Product building blocks |
+| includeActions | Include actions |
+| excludeBlocked | `true` or `false` (optional) |
+
+Response on success:
+
+| Field | Description |
+| --- | --- |
+| contractList | List of [contract objects](#contract-object) |
+
+### Contract Object
+| Field | Description |
+| --- | --- |
+| contract | [Contract](#contract) |
+
+### Contract
+| Field | Description |
+| --- | --- |
+| accountNumber | Account number |
+| actions | List of [actions](#action) |
+| balance | [Balance](#balance)
+| contractNumber | Contract number |
+| customer | [Customer](#customer) |
+| id | Id |
+| isBlocked | Is blocked |
+| product | [Product](#product) |
+| status | Status |
+
+### Action
+| Field | Description |
+| --- | --- |
+| name | Name |
+
+### Balance
+| Field | Description |
+| --- | --- |
+| amount | Amount |
+| currencyCode | Currency code |
+
+### Customer
+| Field | Description |
+| --- | --- |
+| bcNumber | BC number |
+| interpayName | Interpay name |
+
+### Product
+| Field | Description |
+| --- | --- |
+| buildingBlockId | Building block id |
+| id | Id |
+| name | Name |
+| productGroup | Product group |
+| resourceType | Resource type |
+| transferOptions | List of strings |
