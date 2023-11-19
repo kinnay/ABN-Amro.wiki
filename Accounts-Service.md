@@ -19,8 +19,10 @@ This service provides information about your bank accounts, including payment ac
 | productGroups | Product groups |
 | includeActionNames | Include action names |
 | productBuildingBlocks | Product building blocks |
-| includeActions | Include actions |
+| includeActions | `BASIC` |
 | excludeBlocked | `true` or `false` (optional) |
+| excludeStatus | Exclude statuses |
+| bcNumber | BC number |
 
 Response on success:
 
