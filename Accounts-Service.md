@@ -1,7 +1,7 @@
 [[Services]] > Accounts
 ---
 
-This service provides information about your bank accounts, including current accounts, saving accounts and investments.
+This service provides information about your bank accounts, including payment accounts, saving accounts and investments.
 
 ## Methods
 | Method | Path |
