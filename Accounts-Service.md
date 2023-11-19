@@ -15,7 +15,7 @@ This service provides information about your bank accounts, including payment ac
 
 | Param | Description |
 | --- | --- |
-| productGroups | [Product groups](#product-groups) |
+| productGroups | [Product groups](#product-groups) (comma separated) |
 | includeActionNames | Include action names |
 | productBuildingBlocks | Product building blocks |
 | includeActions | `BASIC` |
