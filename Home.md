@@ -29,7 +29,7 @@ The user agent of mobile applications is formatted as follows (including the bra
 | Card number | Bank card number (empty until the session is [authorized](Authorization-Service)) |
 
 Example:
-`[Bankieren]/[12.44] [Apple]/[iPhone15,4] [iOS/17.1.1] [487128F4-ABDE-4667-8103-E4D2C8AF415E] [8731326943] [231]`
+`[Bankieren]/[12.44] [Apple]/[iPhone15,4] [iOS/17.1.1] [487128F4-ABDE-4667-8103-E4D2C8AF415E] [562813888] [231]`
 
 ## Service Versions
 Some methods require an `x-aab-serviceversion` header that is set to the latest version of the method. This is indicated in this wiki where necessary.
