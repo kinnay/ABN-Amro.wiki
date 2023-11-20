@@ -8,7 +8,8 @@ Table of contents:
 
 * [Mobile app user agent](#mobile-app-user-agent)
 * [Service versions](#service-version)
-* [API errors](#api-errors)
+* [API errors](#api-errors-service) (general)
+* [API errors](#api-errors-session-validation) (session validation)
 
 ## Mobile App User Agent
 The user agent of mobile applications is formatted as follows (including the brackets):
@@ -33,8 +34,8 @@ Example:
 ## Service Versions
 Some methods require an `x-aab-serviceversion` header that is set to the latest version of the method. This is indicated in this wiki where necessary.
 
-## API Errors
-When an error occurs, the API returns the following payload:
+## API Errors (general)
+In most cases, when an error occurs, the API returns the following payload:
 
 | Field | Description |
 | --- | --- |
@@ -70,3 +71,21 @@ Example error response:
   }
 ]
 ```
+
+## API Errors (session validation)
+When an API method requires authorization, but the session is not authorized, the server usually returns an empty 401 response. Sometimes, it includes the following payload:
+
+| Field | Description |
+| --- | --- |
+| errors | List of errors |
+
+Each error has the following fields:
+
+| Field | Description |
+| --- | --- |
+| status | `UNAUTHORIZED` |
+| traceId | 32 hex digits |
+| code | Error code (`RB_CSM_001`) |
+| params | Unknown (null) |
+
+Because this error looks different from the [regular error response](#api-errors-general), it is probably returned by a proxy in front of the real API backend.
