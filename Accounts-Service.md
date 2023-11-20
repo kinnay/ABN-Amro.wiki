@@ -21,7 +21,7 @@ This service provides information about your bank accounts, including payment ac
 | includeActions | `BASIC` (optional) |
 | excludeBlocked | `true` or `false` (optional) |
 | excludeStatus | Exclude statuses (optional) |
-| bcNumber | BC number (optional) |
+| bcNumber | Business contact number (optional) |
 | contractIds | Contract ids (optional) |
 
 Response on success:
@@ -62,7 +62,7 @@ Response on success:
 ### Customer
 | Field | Description |
 | --- | --- |
-| bcNumber | BC number |
+| bcNumber | Business contact number |
 | interpayName | Interpay name |
 
 ### Product
