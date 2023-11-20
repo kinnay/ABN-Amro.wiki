@@ -1,7 +1,7 @@
 [[Services]] > Accounts
 ---
 
-This service provides information about your bank accounts, including payment accounts, saving accounts and investments.
+This service provides information about your bank accounts, including payment accounts, savings accounts and investments.
 
 ## Methods
 | Method | Path |
@@ -13,16 +13,18 @@ This service provides information about your bank accounts, including payment ac
 | :information_source: Service version: v2 |
 | --- |
 
+Returns your list of contracts, such as payment accounts, savings accounts and investments. All parameters are optional.
+
 | Param | Description |
 | --- | --- |
+| productGroups | [Product groups](#product-groups) (comma separated) |
+| productBuildingBlocks | Product building blocks |
+| includeActions | `BASIC` |
 | includeActionNames | Include [action names](#action-names) (comma separated) |
-| productGroups | [Product groups](#product-groups) (comma separated, optional) |
-| productBuildingBlocks | Product building blocks (optional) |
-| includeActions | `BASIC` (optional) |
-| excludeBlocked | `true` or `false` (optional) |
-| excludeStatus | Exclude statuses (optional) |
-| bcNumber | Business contact number (optional) |
-| contractIds | Contract ids (optional) |
+| excludeBlocked | `true` or `false` |
+| excludeStatus | Exclude statuses |
+| bcNumber | Business contact number |
+| contractIds | Contract ids |
 
 Response on success:
 
