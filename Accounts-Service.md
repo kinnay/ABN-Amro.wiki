@@ -78,7 +78,115 @@ Response on success:
 | transferOptions | List of strings |
 
 ### Example
-
+```json
+{
+  "contractList": [
+    {
+      "contract": {
+        "resourceType": "Contract",
+        "id": "101_1235180208",
+        "contractNumber": "1235180208",
+        "chid": "FAG419597",
+        "concerning": "",
+        "isBlocked": false,
+        "status": "ACTIVE",
+        "product": {
+          "resourceType": "Product",
+          "id": 1,
+          "buildingBlockId": 101,
+          "name": "Overeenkomst Toegang",
+          "productGroup": "PAYMENT_SERVICES",
+          "creditAccount": false
+        },
+        "customer": {
+          "appearanceType": "PERSON",
+          "bcNumber": 125882893,
+          "interpayName": "E ROZENHART"
+        },
+        "parentContract": {
+          "id": ""
+        }
+      }
+    },
+    {
+      "contract": {
+        "accountNumber": "NL04ABNA0562813888",
+        "resourceType": "Account",
+        "id": "5_562813888",
+        "contractNumber": "562813888",
+        "chid": "JDB102140",
+        "concerning": "",
+        "isBlocked": false,
+        "status": "ACTIVE",
+        "balance": {
+          "amount": 6751.79,
+          "currencyCode": "EUR"
+        },
+        "product": {
+          "resourceType": "AccountProduct",
+          "id": 423,
+          "buildingBlockId": 5,
+          "name": "Studentenrekening",
+          "productGroup": "PAYMENT_ACCOUNTS",
+          "accountType": "CURRENT_ACCOUNT",
+          "transferOptions": [
+            "TRANSFER_DEBIT",
+            "URGENT_TRANSFER_DEBIT",
+            "ACCEPT_GIRO_DEBIT",
+            "DIRECT_DEBIT",
+            "INTERNATIONAL_TRANSFER_DEBIT"
+          ],
+          "creditAccount": false
+        },
+        "customer": {
+          "appearanceType": "PERSON",
+          "bcNumber": 125882893,
+          "interpayName": "E ROZENHART"
+        },
+        "parentContract": {
+          "id": ""
+        }
+      }
+    },
+    {
+      "contract": {
+        "accountNumber": "NL74ABNA0627424817",
+        "resourceType": "Account",
+        "id": "5_627424817",
+        "contractNumber": "627424817",
+        "chid": "KMT096561",
+        "concerning": "",
+        "isBlocked": false,
+        "status": "ACTIVE",
+        "balance": {
+          "amount": 21941.49,
+          "currencyCode": "EUR"
+        },
+        "product": {
+          "resourceType": "AccountProduct",
+          "id": 3621,
+          "buildingBlockId": 5,
+          "name": "Direct Sparen",
+          "productGroup": "SAVINGS_ACCOUNTS",
+          "accountType": "CURRENT_ACCOUNT",
+          "transferOptions": [
+            "LIMITED_TRANSFER_DEBIT"
+          ],
+          "creditAccount": false
+        },
+        "customer": {
+          "appearanceType": "PERSON",
+          "bcNumber": 125882893,
+          "interpayName": "E ROZENHART"
+        },
+        "parentContract": {
+          "id": ""
+        }
+      }
+    }
+  ]
+}
+```
 
 ## Product Groups
 | Product group |
