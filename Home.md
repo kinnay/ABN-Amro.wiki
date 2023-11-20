@@ -53,3 +53,20 @@ A list of message codes can be obtained here:
 
 * https://www.abnamro.nl/mobileremoteconfigurations/mobielbankieren/nl/remotemessages.json
 * https://www.abnamro.nl/mobileremoteconfigurations/mobielbankieren/en/remotemessages.json
+
+Error codes that are not in this list use a predefined message format instead, such as:
+* `nl,ERROR message 'MESSAGE_RST506_6001'`
+* `Er is een technische fout opgetreden. Als u contact met ons opneemt, meld dan de volgende code: MESSAGE_SEC02L_0090`
+
+Example error response:
+
+```json
+[
+  {
+    "messageKey": "MESSAGE_BAI001_6020",
+    "params": null,
+    "messageType": "ERROR",
+    "messageText": "Kunt u een responsecode invullen?"
+  }
+]
+```
