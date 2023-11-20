@@ -19,12 +19,12 @@ Returns your list of contracts, such as payment accounts, savings accounts and i
 | --- | --- |
 | productGroups | [Product group](#product-groups) filter (comma separated list) |
 | productBuildingBlocks | Building block id filter (command separated list) |
-| includeActions | `BASIC` |
-| includeActionNames | Include [action names](#action-names) (comma separated) |
+| includeActions | If present, the response contains a list of actions that are allowed on this contract. Must be set to `BASIC`. Used together with `includeActionNames`. |
+| includeActionNames | Specifies which [action names](#action-names) may be included in the response (comma separated list). Used together with `includeActions`. |
 | excludeBlocked | `true` or `false` |
-| excludeStatus | Exclude statuses |
-| bcNumber | Business contact number |
-| contractIds | Contract ids |
+| excludeStatus | If present, excludes contracts with one of the given statuses from the response (comma separated list). May include `STATUS_ACTIVE`, `STATUS_INCOMPLETE`, `STATUS_QUOTATION` and `STATUS_EXPIRED` |
+| bcNumber | If present, only contracts with the given business contact number are returned |
+| contractIds | If present, only the specified contract ids are returned |
 
 Response on success:
 
