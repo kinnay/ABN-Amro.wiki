@@ -103,6 +103,7 @@ Response on success:
           "bcNumber": 125882893,
           "interpayName": "E ROZENHART"
         },
+        "sequenceNumber": 0,
         "parentContract": {
           "id": ""
         }
@@ -143,6 +144,12 @@ Response on success:
           "bcNumber": 125882893,
           "interpayName": "E ROZENHART"
         },
+        "actions": [
+            {"name": "SIGN_DOMESTIC_PAYMENTS"},
+            {"name": "VIEW_PAYMENTS"},
+            {"name": "MANAGE_DOMESTIC_PAYMENTS"}
+        ]
+        "sequenceNumber": 0,
         "parentContract": {
           "id": ""
         }
@@ -179,6 +186,12 @@ Response on success:
           "bcNumber": 125882893,
           "interpayName": "E ROZENHART"
         },
+        "actions": [
+            {"name": "SIGN_DOMESTIC_PAYMENTS"},
+            {"name": "VIEW_PAYMENTS"},
+            {"name": "MANAGE_DOMESTIC_PAYMENTS"}
+        ]
+        "sequenceNumber": 0,
         "parentContract": {
           "id": ""
         }
