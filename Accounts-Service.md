@@ -17,8 +17,8 @@ Returns your list of contracts, such as payment accounts, savings accounts and i
 
 | Param | Description |
 | --- | --- |
-| productGroups | [Product groups](#product-groups) (comma separated) |
-| productBuildingBlocks | Product building blocks |
+| productGroups | [Product group](#product-groups) filter (comma separated list) |
+| productBuildingBlocks | Building block id filter (command separated list) |
 | includeActions | `BASIC` |
 | includeActionNames | Include [action names](#action-names) (comma separated) |
 | excludeBlocked | `true` or `false` |
@@ -76,6 +76,9 @@ Response on success:
 | productGroup | [Product group](#product-groups) |
 | resourceType | Resource type |
 | transferOptions | List of strings |
+
+### Example
+
 
 ## Product Groups
 | Product group |
