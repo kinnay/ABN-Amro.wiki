@@ -84,7 +84,7 @@ Response on success:
     "challengeHandle": "593782797",
     "attemptsLeft": 3,
     "challengeDeviceDetails": "/schemes/ATT_5_55/CH_1",
-    "userId": "8731326943_23",
+    "userId": "0562813888_23",
     "eigChallenge": null,
     "eigChallengeHandle": null,
     "eigChallengeDeviceDetails": null,
@@ -101,8 +101,8 @@ Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sess
 
 | Field | Description |
 | --- | --- |
-| accountNumber | Part of IBAN after bank code |
-| cardNumber | Card number |
+| accountNumber | Part of IBAN after bank code (e.g. `NL04ABNA0562813888` becomes `562813888`) |
+| cardNumber | Card number (e.g. `231`) |
 | challengeHandle | Challenge handle |
 | response | Challenge response (hex) |
 | accessToolUsage | [Access tool usage](Authorization-Challenge) |
@@ -111,8 +111,8 @@ Answers a challenge that was obtained with [`/session/loginchallenge`](#get-sess
 | boundDeviceIndexNumber | 0 or bound device index number |
 | isJailbrokenRooted | Boolean whether the device is jailbroken or rooted |
 | isBound | Boolean whether the device is bound |
-| imei | IMEI |
-| telephoneNo | Phone number |
+| imei | IMEI (optional) |
+| telephoneNo | Phone number (optional) |
 
 Response on success:
 
@@ -137,7 +137,21 @@ Response on success:
 | reference | Reference |
 
 ### Example
-
+```json
+{
+  "session": {
+    "lastLogonDate": 1700503560000,
+    "deviceType": "SOFTTOKEN",
+    "connectionType": "ENDTOEND",
+    "selectedCustomer": null,
+    "representative": {
+      "class": "BUSINESS_CONTACT",
+      "reference": "125882893"
+    },
+    "representedCustomer": "125882893"
+  }
+}
+```
 
 ## GET /session/sessionhandoverchallenge
 | Param | Description |
