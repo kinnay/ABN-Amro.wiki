@@ -40,15 +40,20 @@ Response on success:
 ### Contract
 | Field | Description |
 | --- | --- |
-| accountNumber | Account number |
-| actions | List of [actions](#action) |
-| balance | [Balance](#balance)
+| resourceType | `Contract` / `Account` |
+| id | Contract id |
+| accountNumber | Account number (IBAN) |
 | contractNumber | Contract number |
-| customer | [Customer](#customer) |
-| id | Id |
-| isBlocked | Is blocked |
+| chid | Unknown |
+| concerning | Unknown (empty string) |
+| isBlocked | Boolean whether the contract is blocked |
+| status | `ACTIVE` / `EXPIRED` |
+| balance | [Balance](#balance)
 | product | [Product](#product) |
-| status | Status |
+| customer | [Customer](#customer) |
+| actions | List of [actions](#action) |
+| sequenceNumber | Unknown |
+| parentContract | [Parent contract](#parent-contract) |
 
 ### Action
 | Field | Description |
@@ -64,18 +69,26 @@ Response on success:
 ### Customer
 | Field | Description |
 | --- | --- |
+| appearanceType | Unknown |
 | bcNumber | Business contact number |
-| interpayName | Interpay name |
+| interpayName | Customer name |
 
 ### Product
 | Field | Description |
 | --- | --- |
+| resourceType | `Product` / `AccountProduct` |
+| id | Product id |
 | buildingBlockId | Building block id |
-| id | Id |
 | name | Name |
-| productGroup | [Product group](#product-groups) |
-| resourceType | Resource type |
+| productGroup | [Product group](#product-groups)
+| accountType | Account type |
 | transferOptions | List of strings |
+| creditAccount | Boolean |
+
+### Parent Contract
+| Field | Description |
+| --- | --- |
+| id | Parent contract id (usually empty string) |
 
 ### Example
 ```json
