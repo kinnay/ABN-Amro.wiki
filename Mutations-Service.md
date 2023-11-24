@@ -62,7 +62,7 @@ On success, this method returns the following response:
 | debitCredit | `DEBIT` / `CREDIT` |
 | descriptionLines | List of strings |
 | indicatorDigitalInvoice | Boolean |
-| mutationCode | Mutation code |
+| mutationCode | [Mutation code](#mutation-code) |
 | paymentStatus | `DEFAULT` / `INITIAL` / `APPROVED` / `PENDING` / `REJECTED` |
 | statusTimestamp | Status timestamp (in milliseconds) |
 | transactionDate | Transaction date (timestamp in milliseconds) |
