@@ -90,3 +90,16 @@ Response on success:
 | Field | Description |
 | --- | --- |
 | mutationsList | [Mutations list](#mutations-list) |
+
+## Mutation Codes
+| Value | Name |
+| --- | --- |
+| `247` | `SDD_MUTATION_CODE` |
+| `249` | `SDD_B2B_MUTATION_CODE` |
+| `361` | `MFG_MUTATION_WITHDRAWAL` |
+| `363` | `MFG_MUTATION_DEPOSIT` |
+| `369` | `BEA_MUTATION_CODE_1` |
+| `426` | `BEA_MUTATION_CODE_2` |
+| `529` | `CASH_BACK_MUTATION` |
+| `654` | `INBOUND_TRANSFER` |
+| `658` | `OUTBOUND_TRANSFER` |
