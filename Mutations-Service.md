@@ -102,7 +102,7 @@ Response on success:
 | `411` | | Periodic transfer |
 | `426` | `BEA_MUTATION_CODE_2` | Payment terminal |
 | `445` | | Cash withdrawal |
-| `526` | | |
+| `526` | | Service fee |
 | `529` | `CASH_BACK_MUTATION` | |
 | `591` | | Interest |
 | `654` | `INBOUND_TRANSFER` | Inbound transfer |
