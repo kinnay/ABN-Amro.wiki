@@ -92,14 +92,20 @@ Response on success:
 | mutationsList | [Mutations list](#mutations-list) |
 
 ## Mutation Codes
-| Value | Name |
-| --- | --- |
+| Value | Name | Description |
+| --- | --- | --- |
 | `247` | `SDD_MUTATION_CODE` |
 | `249` | `SDD_B2B_MUTATION_CODE` |
 | `361` | `MFG_MUTATION_WITHDRAWAL` |
 | `363` | `MFG_MUTATION_DEPOSIT` |
 | `369` | `BEA_MUTATION_CODE_1` |
+| `411` | Unknown |
 | `426` | `BEA_MUTATION_CODE_2` |
+| `445` | Unknown |
+| `526` | Unknown |
 | `529` | `CASH_BACK_MUTATION` |
+| `591` | Unknown |
 | `654` | `INBOUND_TRANSFER` |
+| `656` | Unknown |
 | `658` | `OUTBOUND_TRANSFER` |
+| `944` | Unknown |
