@@ -20,3 +20,4 @@
   * [Logo metadata](Logo-Metadata-Service)
   * [Mutations](Mutations-Service)
   * [Saving targets](Saving-Targets-Service)
+  * [Signing](Signing-Service)
