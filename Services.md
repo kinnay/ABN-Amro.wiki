@@ -36,6 +36,6 @@ The methods that are provided by the API can be classified into the following se
 * [Saving targets](Saving-Targets-Service)
 * Short disturbance message
 * Sign item document
-* Signing
+* [Signing](Signing-Service)
 * Task list
 * User preference
