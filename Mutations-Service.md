@@ -108,4 +108,5 @@ Response on success:
 | `654` | `INBOUND_TRANSFER` | Inbound transfer |
 | `656` | | Inbound transfer |
 | `658` | `OUTBOUND_TRANSFER` | Outbound transfer |
+| `838` | | Investment |
 | `944` | | iDEAL payment |
