@@ -3,6 +3,8 @@
 
 This page explains general concepts about the API. For more specific information, visit the page that contains the [list of services](Services).
 
+The API is provided at https://www.abnamro.nl, and is used by both the website and mobile apps. The request and response body are JSON-encoded.
+
 Table of contents:
 
 * [Service versions](#service-version)
