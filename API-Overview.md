@@ -7,7 +7,7 @@ The API is provided at https://www.abnamro.nl, and is used by both the website a
 
 Table of contents:
 
-* [Service versions](#service-version)
+* [Service versions](#service-versions)
 * [Mobile app user agent](#mobile-app-user-agent)
 * [API errors](#api-errors-service) (general)
 * [API errors](#api-errors-session-validation) (session validation)
