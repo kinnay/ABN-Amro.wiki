@@ -99,10 +99,11 @@ Response on success:
 | `361` | `MFG_MUTATION_WITHDRAWAL` | |
 | `363` | `MFG_MUTATION_DEPOSIT` | Cash deposit |
 | `369` | `BEA_MUTATION_CODE_1` | Payment terminal (abroad) |
+| `397` | | Investment fee |
 | `411` | | Periodic transfer |
 | `426` | `BEA_MUTATION_CODE_2` | Payment terminal |
 | `445` | | Cash withdrawal |
-| `526` | | Service fee |
+| `526` | | Account fee |
 | `529` | `CASH_BACK_MUTATION` | |
 | `591` | | Interest |
 | `654` | `INBOUND_TRANSFER` | Inbound transfer |
