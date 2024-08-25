@@ -109,7 +109,8 @@ Response on success:
 | `654` | `INBOUND_TRANSFER` | Inbound transfer |
 | `656` | | Inbound transfer |
 | `658` | `OUTBOUND_TRANSFER` | Outbound transfer |
-| `792` | | Inbound transfer (foreign) |
+| `788` | | Transfer cost (international) |
+| `792` | | Inbound transfer (international) |
 | `808` | | Guided investment deposit |
 | `838` | | Investment order (purchase) |
 | `944` | | iDEAL payment |
